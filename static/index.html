@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI汉字谜题</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- 左侧栏：对话文件信息 -->
+        <aside class="left-panel">
+            <div class="panel-header">
+                <h2>对话记录</h2>
+            </div>
+            <div class="file-list" id="fileList">
+                <!-- 对话文件列表将在这里动态生成 -->
+            </div>
+            <div class="file-actions">
+                <button id="newChatBtn" class="btn btn-primary">新建游戏</button>
+            </div>
+        </aside>
+
+        <!-- 中间栏：AI对话区域 -->
+        <main class="center-panel">
+            <div class="chat-header">
+                <h2>AI汉字谜题助手</h2>
+            </div>
+            <div class="chat-messages" id="chatMessages">
+                <!-- 聊天消息将在这里动态显示 -->
+                <div class="message ai-message">
+                    <div class="message-content">
+                        欢迎来到AI汉字谜题！我可以帮你解答关于汉字的谜题和问题。请开始你的提问吧！
+                    </div>
+                </div>
+            </div>
+            <div class="chat-input-area">
+                <textarea 
+                    id="messageInput" 
+                    placeholder="输入你的问题或谜题..." 
+                    rows="3"></textarea>
+                <button id="sendBtn" class="btn btn-send">发送</button>
+            </div>
+        </main>
+
+        <!-- 右侧栏：游戏介绍 -->
+        <aside class="right-panel">
+            <div class="panel-header">
+                <h2>游戏介绍</h2>
+            </div>
+            <div class="game-info">
+                <section class="info-section">
+                    <h3>什么是AI汉字谜题？</h3>
+                    <p>这是一个结合人工智能的汉字解谜游戏。你可以向AI提出各种汉字相关的谜题，或者让AI为你生成有趣的汉字谜题。</p>
+                </section>
+
+                <section class="info-section">
+                    <h3>如何开始？</h3>
+                    <ol>
+                        <li>在中间对话框中输入你的问题</li>
+                        <li>可以让AI出谜题给你猜</li>
+                        <li>也可以向AI请教汉字的奥秘</li>
+                        <li>保存你喜欢的对话记录</li>
+                    </ol>
+                </section>
+
+                <section class="info-section">
+                    <h3>示例问题</h3>
+                    <ul>
+                        <li>给我出一个字谜</li>
+                        <li>"木"字加一笔是什么字？</li>
+                        <li>解释一下"明"字的构成</li>
+                        <li>有哪些带"水"偏旁的字？</li>
+                    </ul>
+                </section>
+
+                <section class="info-section">
+                    <h3>功能特点</h3>
+                    <ul>
+                        <li>智能AI对话交互</li>
+                        <li>丰富的汉字知识库</li>
+                        <li>对话记录管理</li>
+                        <li>支持导入导出</li>
+                    </ul>
+                </section>
+            </div>
+        </aside>
+    </div>
+
+    <script src="/static/script.js?v=2"></script>
+</body>
+</html>
